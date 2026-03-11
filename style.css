@@ -1,0 +1,71 @@
+body{
+font-family: Arial;
+background: linear-gradient(to right,#4facfe,#00f2fe);
+text-align:center;
+margin:0;
+padding:30px;
+}
+
+h1{
+color:white;
+margin-bottom:30px;
+}
+
+.container{
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:wrap;
+}
+
+.card{
+background:white;
+padding:20px;
+border-radius:12px;
+width:200px;
+box-shadow:0 5px 15px rgba(0,0,0,0.2);
+transition:0.3s;
+}
+
+.card:hover{
+transform:scale(1.05);
+}
+
+.city{
+font-size:22px;
+font-weight:bold;
+}
+
+.temp{
+font-size:28px;
+margin:10px 0;
+}
+
+.condition{
+font-size:18px;
+}
+
+.emoji{
+font-size:40px;
+}
+
+.loader{
+border:6px solid #f3f3f3;
+border-top:6px solid #3498db;
+border-radius:50%;
+width:40px;
+height:40px;
+animation:spin 1s linear infinite;
+margin:20px auto;
+}
+
+@keyframes spin{
+0%{transform:rotate(0deg);}
+100%{transform:rotate(360deg);}
+}
+
+.error{
+color:red;
+font-size:18px;
+margin-top:20px;
+}
